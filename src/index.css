@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7fb;
+  color: #18212f;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2 {
+  color: #18212f;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+.navbar .nav-link.active {
+  font-weight: 600;
+}
+
+.text-muted {
+  color: #5b6472 !important;
+}

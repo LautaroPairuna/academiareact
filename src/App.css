@@ -1,0 +1,95 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.hero-panel {
+  padding: 2rem;
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg, #ffffff 0%, #eef6ff 100%);
+  border: 1px solid #dbe7f4;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+.hero-panel--activity {
+  background:
+    radial-gradient(circle at top right, rgba(13, 110, 253, 0.12), transparent 30%),
+    linear-gradient(135deg, #ffffff 0%, #eef6ff 100%);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.filter-panel {
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.course-card,
+.summary-card {
+  border-radius: 1rem;
+}
+
+.summary-card {
+  box-shadow: none !important;
+  border: 1px solid #e8edf4 !important;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.hero-block,
+.info-panel,
+.panel-lateral {
+  border-radius: 1rem;
+}
+
+.hero-block {
+  padding: 1rem 1.1rem;
+  background-color: rgba(255, 255, 255, 0.72);
+  border: 1px solid #dbe7f4;
+}
+
+.hero-block__title {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #0d6efd;
+}
+
+.info-panel,
+.panel-lateral {
+  background-color: #ffffff;
+}
+
+.feature-list {
+  padding-left: 1.1rem;
+  color: #3e4a59;
+}
+
+.feature-list li + li {
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .hero-panel {
+    padding: 1.5rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+}
